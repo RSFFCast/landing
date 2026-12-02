@@ -21,6 +21,19 @@
 	<itunes:type>serial</itunes:type>
 	
   <item>
+      <title>Duncan Canal, Alaska, XI</title>
+      <description>by Gayle Lauradunn in The Geography of Absence</description>
+      <enclosure url="https://archive.org/download/20261202-duncan-canal-alaska-xi/20261202_Duncan_Canal_Alaska_XI.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Wed, 2 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:season>26</itunes:season>
+      <itunes:episode>68</itunes:episode>
+      <itunes:author>Gayle Lauradunn</itunes:author>
+      <itunes:image href="https://archive.org/download/20261202-duncan-canal-alaska-xi/20261202_Duncan_Canal_Alaska_XI.JPG"/>
+      <link>https://archive.org/details/20261202-duncan-canal-alaska-xi</link>
+      <guid>https://archive.org/details/20261202-duncan-canal-alaska-xi</guid>
+  </item>		
+	
+  <item>
       <title>Duncan Canal, Alaska, X</title>
       <description>by Gayle Lauradunn in The Geography of Absence</description>
       <enclosure url="https://archive.org/download/20261201-duncan-canal-alaska-x/20261201_Duncan_Canal_Alaska_X.mp3" type="audio/mpeg" length="12345"/>
