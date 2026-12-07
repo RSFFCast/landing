@@ -21,6 +21,32 @@
 	<itunes:type>serial</itunes:type>
 	
   <item>
+      <title>Rose</title>
+      <description>by Benjamin Gucciardi in The Arguments</description>
+      <enclosure url="https://archive.org/download/20261207-rose/20261207_Rose.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Mon, 7 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:season>27</itunes:season>
+      <itunes:episode>2</itunes:episode>
+      <itunes:author>Benjamin Gucciardi</itunes:author>
+      <itunes:image href="https://archive.org/download/20261207-rose/20261207_Rose.JPG"/>
+      <link>https://archive.org/details/20261207-rose</link>
+      <guid>https://archive.org/details/20261207-rose</guid>
+  </item>		
+	
+  <item>
+      <title>Catania</title>
+      <description>by Benjamin Gucciardi in The Arguments</description>
+      <enclosure url="https://archive.org/download/20261206-catania/20261206_Catania.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Sun, 6 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:season>27</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:author>Benjamin Gucciardi</itunes:author>
+      <itunes:image href="https://archive.org/download/20261206-catania/20261206_Catania.JPG"/>
+      <link>https://archive.org/details/20261206-catania</link>
+      <guid>https://archive.org/details/20261206-catania</guid>
+  </item>		
+	
+  <item>
       <title>Duncan Canal, Alaska, XIV</title>
       <description>by Gayle Lauradunn in The Geography of Absence</description>
       <enclosure url="https://archive.org/download/20261205-duncan-canal-alaska-xiv/20261205_Duncan_Canal_Alaska_XIV.mp3" type="audio/mpeg" length="12345"/>
