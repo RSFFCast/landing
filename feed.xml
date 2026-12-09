@@ -21,6 +21,19 @@
 	<itunes:type>serial</itunes:type>
 	
   <item>
+      <title>Triolet for Paradise</title>
+      <description>by Benjamin Gucciardi in The Arguments</description>
+      <enclosure url="https://archive.org/download/20261209-triolet-for-paradise/20261209_Triolet_for_Paradise.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Wed, 9 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:season>27</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:author>Benjamin Gucciardi</itunes:author>
+      <itunes:image href="https://archive.org/download/20261209-triolet-for-paradise/20261209_Triolet_for_Paradise.JPG"/>
+      <link>https://archive.org/details/20261209-triolet-for-paradise</link>
+      <guid>https://archive.org/details/20261209-triolet-for-paradise</guid>
+  </item>		
+	
+  <item>
       <title>Thread Count</title>
       <description>by Benjamin Gucciardi in The Arguments</description>
       <enclosure url="https://archive.org/download/20261208-thread-count/20261208_Thread_Count.mp3" type="audio/mpeg" length="12345"/>
