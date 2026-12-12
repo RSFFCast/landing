@@ -21,6 +21,19 @@
 	<itunes:type>serial</itunes:type>
 	
   <item>
+      <title>Lineage</title>
+      <description>by Benjamin Gucciardi in The Arguments</description>
+      <enclosure url="https://archive.org/download/20261212-lineage/20261212_Lineage.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:season>27</itunes:season>
+      <itunes:episode>7</itunes:episode>
+      <itunes:author>Benjamin Gucciardi</itunes:author>
+      <itunes:image href="https://archive.org/download/20261212-lineage/20261212_Lineage.JPG"/>
+      <link>https://archive.org/details/20261212-lineage</link>
+      <guid>https://archive.org/details/20261212-lineage</guid>
+  </item>		
+	
+  <item>
       <title>Night Fishing, Lampedusa</title>
       <description>by Benjamin Gucciardi in The Arguments</description>
       <enclosure url="https://archive.org/download/20261211-night-fishing-lampedusa/20261211_Night_Fishing_Lampedusa.mp3" type="audio/mpeg" length="12345"/>
