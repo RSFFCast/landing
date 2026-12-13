@@ -21,6 +21,19 @@
 	<itunes:type>serial</itunes:type>
 	
   <item>
+      <title>El Zorro</title>
+      <description>by Benjamin Gucciardi in The Arguments</description>
+      <enclosure url="https://archive.org/download/20261213-el-zorro/20261213_El_Zorro.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:season>27</itunes:season>
+      <itunes:episode>8</itunes:episode>
+      <itunes:author>Benjamin Gucciardi</itunes:author>
+      <itunes:image href="https://archive.org/details/20261213-el-zorro"/>
+      <link>https://archive.org/details/20261213-el-zorro</link>
+      <guid>https://archive.org/details/20261213-el-zorro</guid>
+  </item>		
+	
+  <item>
       <title>Lineage</title>
       <description>by Benjamin Gucciardi in The Arguments</description>
       <enclosure url="https://archive.org/download/20261212-lineage/20261212_Lineage.mp3" type="audio/mpeg" length="12345"/>
