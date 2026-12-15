@@ -21,6 +21,19 @@
 	<itunes:type>serial</itunes:type>
 	
   <item>
+      <title>Argument</title>
+      <description>by Benjamin Gucciardi in The Arguments</description>
+      <enclosure url="https://archive.org/download/20261215-argument/20261215_Argument.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:season>27</itunes:season>
+      <itunes:episode>10</itunes:episode>
+      <itunes:author>Benjamin Gucciardi</itunes:author>
+      <itunes:image href="https://archive.org/download/20261215-argument/20261215_Argument.JPG"/>
+      <link>https://archive.org/details/20261215-argument</link>
+      <guid>https://archive.org/details/20261215-argument</guid>
+  </item>			
+	
+  <item>
       <title>Waiting for My Daughter to Be Born</title>
       <description>by Benjamin Gucciardi in The Arguments</description>
       <enclosure url="https://archive.org/download/20261214-waiting-for-my-daughter-to-be-born/20261214_Waiting_for_My_Daughter_to_Be_Born.mp3" type="audio/mpeg" length="12345"/>
