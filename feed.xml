@@ -23,6 +23,19 @@
   <item>
       <title>Argument</title>
       <description>by Benjamin Gucciardi in Arguments</description>
+      <enclosure url="https://archive.org/download/20261218-argument/20261218_Argument.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:season>27</itunes:season>
+      <itunes:episode>13</itunes:episode>
+      <itunes:author>Benjamin Gucciardi</itunes:author>
+      <itunes:image href="https://archive.org/download/20261218-argument/20261218_Argument.JPG"/>
+      <link>https://archive.org/details/20261218-argument</link>
+      <guid>https://archive.org/details/20261218-argument</guid>
+  </item>		
+	
+  <item>
+      <title>Argument</title>
+      <description>by Benjamin Gucciardi in Arguments</description>
       <enclosure url="https://archive.org/download/20261217-argument/20261217_Argument.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
       <itunes:season>27</itunes:season>
