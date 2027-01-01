@@ -21,6 +21,45 @@
 	<itunes:type>serial</itunes:type>
 	
   <item>
+      <title>A Poem Wants You to Be Whole</title>
+      <description>by Benjamin Gucciardi in Arguments</description>
+      <enclosure url="https://archive.org/download/20270101-a-poem-wants-you-to-be-whole/20270101_A_Poem_Wants_You_to_be_Whole.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Fri, 1 Jan 2027 12:00:00 +0000</pubDate>
+      <itunes:season>27</itunes:season>
+      <itunes:episode>26</itunes:episode>
+      <itunes:author>Benjamin Gucciardi</itunes:author>
+      <itunes:image href="https://archive.org/download/20270101-a-poem-wants-you-to-be-whole/20270101_A_Poem_Wants_You_to_be_Whole.JPG"/>
+      <link>https://archive.org/details/20270101-a-poem-wants-you-to-be-whole</link>
+      <guid>https://archive.org/details/20270101-a-poem-wants-you-to-be-whole</guid>
+  </item>		
+	
+  <item>
+      <title>Birthday Party on the Shoreline Beneath the Refinery</title>
+      <description>by Benjamin Gucciardi in Arguments</description>
+      <enclosure url="https://archive.org/download/20261231-birthday-party-on-the-shoreline-beneath-the-refinery/20261231_Birthday_Party_on_the_Shoreline_Beneath_the_Refinery.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:season>27</itunes:season>
+      <itunes:episode>25</itunes:episode>
+      <itunes:author>Benjamin Gucciardi</itunes:author>
+      <itunes:image href="https://archive.org/download/20261231-birthday-party-on-the-shoreline-beneath-the-refinery/20261231_Birthday_Party_on_the_Shoreline_Beneath_the_Refinery.JPG"/>
+      <link>https://archive.org/details/20261231-birthday-party-on-the-shoreline-beneath-the-refinery</link>
+      <guid>https://archive.org/details/20261231-birthday-party-on-the-shoreline-beneath-the-refinery</guid>
+  </item>	
+  
+  <item>
+      <title>A Poem Wants You to Be Broken</title>
+      <description>by Benjamin Gucciardi in Arguments</description>
+      <enclosure url="https://archive.org/download/20261230-a-poem-wants-you-to-be-broken/20261230_A_Poem_Wants_You_to_Be_Broken.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+      <itunes:season>27</itunes:season>
+      <itunes:episode>24</itunes:episode>
+      <itunes:author>Benjamin Gucciardi</itunes:author>
+      <itunes:image href="https://archive.org/download/20261230-a-poem-wants-you-to-be-broken/20261230_A_Poem_Wants_You_to_Be_Broken.JPG"/>
+      <link>https://archive.org/details/20261230-a-poem-wants-you-to-be-broken</link>
+      <guid>https://archive.org/details/20261230-a-poem-wants-you-to-be-broken</guid>
+  </item>	 
+	
+  <item>
       <title>Argument</title>
       <description>by Benjamin Gucciardi in Arguments</description>
       <enclosure url="https://archive.org/download/20261228-argument/20261228_Argument.mp3" type="audio/mpeg" length="12345"/>
