@@ -1557,13 +1557,13 @@
   <item>
       <title>A Little House</title>
       <description>by Edward Pittman in Tell Me How You Are</description>
-      <enclosure url="https://archive.org/download/20260831-a-little-house_202609/20260831_A_Little_House.mp3" type="audio/mpeg" length="12345"/>
+      <enclosure url="https://archive.org/download/20260831-a-little-house/20260831_A_Little_House.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Mon, 31 Aug 2026 12:00:00 +0000</pubDate>
       <itunes:season>25</itunes:season>
       <itunes:episode>45</itunes:episode>
       <itunes:author>Edward Pittman</itunes:author>
-      <itunes:image href="https://archive.org/download/20260831-a-little-house_202609/20260831_A_Little_House.JPG"/>
-      <link>https://archive.org/details/20260831-a-little-house_202609</link>
+      <itunes:image href="https://archive.org/download/20260831-a-little-house/20260831_A_Little_House.JPG"/>
+      <link>https://archive.org/details/20260831-a-little-house</link>
       <guid>https://archive.org/details/20260831-a-little-house_202609</guid>
   </item>		
 	
@@ -19408,7 +19408,7 @@
 	  
     <item>
       <title>acknowledgements</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20220119-acknowledgements/20220119_acknowledgements.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Wed, 19 Jan 2022 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19421,7 +19421,7 @@
 
     <item>
       <title>notes</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20220118-notes/20220118_notes.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Tue, 18 Jan 2022 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19434,7 +19434,7 @@
 
     <item>
       <title>my nig</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20220117-my-nig/20220117_my_nig.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Mon, 17 Jan 2022 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19447,7 +19447,7 @@
 
     <item>
       <title>my poems</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20220113-my-poems/20220113_my_poems.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Thu, 13 Jan 2022 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19460,7 +19460,7 @@
 
     <item>
       <title>the fat one with the switch</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20220112-the-fat-one-with-the-switch/20220112_the_fat_one_with_the_switch.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Tue, 11 Jan 2022 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19473,7 +19473,7 @@
 	  
     <item>
       <title>waiting on you to die so i can be myself</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20220110-waiting-on-you-to-die-so-i-can-be-myself/20220110_waiting_on_you_to_die_so_i_can_be_myself.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Mon, 10 Jan 2022 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19486,7 +19486,7 @@
 
     <item>
       <title>happy hour</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20220109-happy-hour/20220109_happy_hour.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Sun, 9 Jan 2022 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19499,7 +19499,7 @@
 
     <item>
       <title>gay cancer</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20220108-gay-cancer/20220108_gay_cancer.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Sat, 8 Jan 2022 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19512,7 +19512,7 @@
 
     <item>
       <title>trees!</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20220106-trees/20220106_trees%21.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Thu, 6 Jan 2022 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19525,7 +19525,7 @@
 
     <item>
       <title>old confession &amp; new</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20220104-old-confession-new/20220104_old_confession_&amp;_new.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Tue, 4 Jan 2022 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19538,7 +19538,7 @@
 	  
     <item>
       <title>C. R. E. A. M.</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20220101-c.-r.-e.-a.-m./20220101_C.R.E.A.M..mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Sat, 1 Jan 2022 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19551,7 +19551,7 @@
 	  
     <item>
       <title>broke n rice</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211231-broke-n-rice/20211231_broke_n_rice.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Fri, 31 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19564,7 +19564,7 @@
 
     <item>
       <title>all the good dick lives in Brooklyn Park</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211228-all-the-good-dick-lives-in-brooklyn-park/20211228_all_the_good_dick_lives_in_Brooklyn_Park.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Tue, 28 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19577,7 +19577,7 @@
 
     <item>
       <title>undetectable</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211227-undetectable/20211227_undetectable.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Mon, 27 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19590,7 +19590,7 @@
 
     <item>
       <title>depression food</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211226-depression-food/20211226_depression_food.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Sun, 26 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19603,7 +19603,7 @@
 
     <item>
       <title>1989-2016</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211225-1989-2016/20211225_1989-2016.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Sat, 25 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19616,7 +19616,7 @@
 
     <item>
       <title>for Andrew</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211224-for-andrew/20211224_for_Andrew.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Fri, 24 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19629,7 +19629,7 @@
 
     <item>
       <title>i didn't like you when i met you</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211223-i-didnt-like-you-when-i-met-you/20211223_i_didn%27t_like_you_when_i_met_you.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Thu, 23 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19642,7 +19642,7 @@
 
     <item>
       <title>what was said at the bus stop</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211221-what-was-said-at-the-bus-stop/20211221_what_was_said_at_the_bus_stop.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Tue, 21 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19655,7 +19655,7 @@
 	  
     <item>
       <title>white niggas</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211220-white-niggas/20211220_white_niggas.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Mon, 20 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19668,7 +19668,7 @@
 
     <item>
       <title>shout out to my niggas in Mexico</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211218-shout-out-to-my-niggas-in-mexico/20211218_shout_out_to_my_niggas_in_Mexico.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Sat, 18 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19681,7 +19681,7 @@
 	  
     <item>
       <title>say it with your whole black mouth</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211217-say-it-with-your-whole-black-mouth/20211217_say_it_with_your_whole_black_mouth.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Fri, 17 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19694,7 +19694,7 @@
 	  
     <item>
       <title>sometimes i wish i felt the side effects</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211216-sometimes-i-wish-i-felt-the-side-effects/20211216_sometimes_i_wish_i_felt_the_side_effects.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Thu, 16 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19707,7 +19707,7 @@
 	  
     <item>
       <title>my bitch!</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211215-my-bitch/20211215_my_bitch%21.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Wed, 15 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19720,8 +19720,8 @@
 
     <item>
       <title>self-portrait as a '90s R&amp;B video</title>
-      <description>by Danez in Smith</description>
-      <enclosure url="https://archive.org/download/20211214-self-portrait-as-a-90s-r-b-video/20211214_self-portrait_as_a_%2790s_R%amp;B_video.mp3" type="audio/mpeg" length="12345"/>
+      <description>by Danez Smith in Homie</description>
+      <enclosure url="https://archive.org/download/20211214-self-portrait-as-a-90s-r-b-video/20211214_self-portrait_as_a_%2790s_R&amp;B_video.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Tue, 14 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
       <itunes:episode>13</itunes:episode>
@@ -19734,7 +19734,7 @@
 	  
     <item>
       <title>on faggotness</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211213-on-faggotness/20211213_on_faggotness.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Mon, 13 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19747,7 +19747,7 @@
 
     <item>
       <title>ode to gold teeth</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211212-ode-to-gold-teeth/20211212_ode_to_gold_teeth.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Sun, 12 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19760,7 +19760,7 @@
 
     <item>
       <title>dogs!</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211211-dogs/20211211_dogs%21.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Sat, 11 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19773,7 +19773,7 @@
 
     <item>
       <title>in lieu of a poem, i'd like to say</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211210-in-lieu-of-a-poem-id-like-to-say/20211210_in_lieu_of_a_poem%2C_i%27d_like_to_say.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Fri, 10 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19786,7 +19786,7 @@
 
     <item>
       <title>the flower who bloomed thru the dance in grandmama's backyard</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211208-the-flower-who-bloomed-thru-the-dance-in-grandmamas-backyard/20211208_the_flower_who_bloomed_thru_the_dance_in_grandmama%27s_backyard.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Wed, 8 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19799,7 +19799,7 @@
 
     <item>
       <title>i'm going back to Minnesota where sadness makes sense</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211206-im-going-back-to-minnesota-where-sadness-makes-sense/20211206_i%27m_going_back_to_Minnesota_where_sadness_makes_sense.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Mon, 6 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19812,7 +19812,7 @@
 	  
     <item>
       <title>rose</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211205-rose/20211205_rose.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Sun, 5 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19825,7 +19825,7 @@
 
     <item>
       <title>fall poem</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211203-fall-poem/20211203_fall_poem.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Fri, 3 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19838,7 +19838,7 @@
 
     <item>
       <title>jumped!</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211202-jumped/20211202_jumped%21.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Thu, 2 Dec 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19851,7 +19851,7 @@
 
     <item>
       <title>how many of us have them</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211127-how-many-of-us-have-them/20211127_how_many_of_us_have_them.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Sat, 27 Nov 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19864,7 +19864,7 @@
 
     <item>
       <title>niggas!</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211126-niggas/20211126_niggas%21.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Fri, 26 Nov 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
@@ -19877,7 +19877,7 @@
 
     <item>
       <title>my president</title>
-      <description>by Danez in Smith</description>
+      <description>by Danez Smith in Homie</description>
       <enclosure url="https://archive.org/download/20211125-my-president/20211125_my_president.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Thu, 25 Nov 2021 12:00:00 +0000</pubDate>
       <itunes:season>4</itunes:season>
