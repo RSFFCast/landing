@@ -21,6 +21,19 @@
 	<itunes:type>serial</itunes:type>
 	
   <item>
+      <title>The Key to the Fields</title>
+      <description>by Benjamin Gucciardi in Arguments</description>
+      <enclosure url="https://archive.org/download/20270102-the-key-to-the-fields/20270102_The_Key_to_the_Fields.mp3" type="audio/mpeg" length="12345"/>
+      <pubDate>Sat, 2 Jan 2027 12:00:00 +0000</pubDate>
+      <itunes:season>27</itunes:season>
+      <itunes:episode>27</itunes:episode>
+      <itunes:author>Benjamin Gucciardi</itunes:author>
+      <itunes:image href="https://archive.org/download/20270102-the-key-to-the-fields/20270102_The_Key_to_the_Fields.JPG"/>
+      <link>https://archive.org/details/20270102-the-key-to-the-fields</link>
+      <guid>https://archive.org/details/20270102-the-key-to-the-fields</guid>
+  </item>		
+	
+  <item>
       <title>A Poem Wants You to Be Whole</title>
       <description>by Benjamin Gucciardi in Arguments</description>
       <enclosure url="https://archive.org/download/20270101-a-poem-wants-you-to-be-whole/20270101_A_Poem_Wants_You_to_be_Whole.mp3" type="audio/mpeg" length="12345"/>
