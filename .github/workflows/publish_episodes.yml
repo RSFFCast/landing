@@ -1,0 +1,53 @@
+name: Publish New Episodes
+
+on:
+  schedule:
+    - cron: '7 12 * * *'  # 12:07 PM, just off the hour because GitHub is busiest at :00
+      timezone: 'America/Denver'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (show what would happen, change nothing)'
+        type: boolean
+        default: true
+      preview_date:
+        description: 'Optional: compare one published day with the feed, e.g. 20270102 (never publishes)'
+        type: string
+        required: false
+
+permissions:
+  contents: write  # commit feed.xml
+  pages: write     # ask GitHub Pages to rebuild
+
+concurrency:
+  group: publish-episodes
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg
+          pip install -q internetarchive==5.13.0 ffmpeg-normalize==1.47.10 google-api-python-client==2.204.1 google-auth==2.63.7
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+      - name: Publish
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
+          PREVIEW_DATE: ${{ inputs.preview_date }}
+          GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
+          IA_ACCESS: ${{ secrets.IA_ACCESS }}
+          IA_SECRET: ${{ secrets.IA_SECRET }}
+          IA_EMAIL: ${{ secrets.IA_EMAIL }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/publish_episodes.py
