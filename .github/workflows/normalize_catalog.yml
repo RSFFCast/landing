@@ -1,0 +1,50 @@
+name: Normalize Back Catalog
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (measure only, change nothing)'
+        type: boolean
+        default: true
+      since:
+        description: 'Only episodes dated on or after this'
+        type: string
+        default: '20260609'
+      limit:
+        description: 'How many to check, newest first (blank = all)'
+        type: string
+        default: '5'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: normalize-catalog
+
+jobs:
+  normalize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg
+          pip install -q internetarchive==5.13.0 ffmpeg-normalize==1.47.10
+
+      - name: Normalize
+        env:
+          DRY_RUN: ${{ inputs.dry_run }}
+          SINCE: ${{ inputs.since }}
+          LIMIT: ${{ inputs.limit }}
+          IA_ACCESS: ${{ secrets.IA_ACCESS }}
+          IA_SECRET: ${{ secrets.IA_SECRET }}
+          IA_EMAIL: ${{ secrets.IA_EMAIL }}
+        run: python scripts/normalize_catalog.py
