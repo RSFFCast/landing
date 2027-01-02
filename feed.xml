@@ -275,7 +275,7 @@
       <itunes:season>27</itunes:season>
       <itunes:episode>8</itunes:episode>
       <itunes:author>Benjamin Gucciardi</itunes:author>
-      <itunes:image href="https://archive.org/details/20261213-el-zorro"/>
+      <itunes:image href="https://archive.org/download/20261213-el-zorro/20261213_El_Zorro.JPG"/>
       <link>https://archive.org/details/20261213-el-zorro</link>
       <guid>https://archive.org/details/20261213-el-zorro</guid>
   </item>		
@@ -1666,8 +1666,8 @@
       <itunes:season>25</itunes:season>
       <itunes:episode>37</itunes:episode>
       <itunes:author>Edward Pittman</itunes:author>
-      <itunes:image href="https://archive.org/download/20260822-you/20260822_You.JPG"/>
-      <link>https://archive.org/download/20260823-seeing/20260823_Seeing.JPG</link>
+      <itunes:image href="https://archive.org/download/20260823-seeing/20260823_Seeing.JPG"/>
+      <link>https://archive.org/details/20260823-seeing</link>
       <guid>https://archive.org/download/20260823-seeing/20260823_Seeing.JPG</guid>
   </item>		
 	
@@ -2442,7 +2442,7 @@
    <item>
       <title>Stop Running Away</title>
       <description>by Jessica Ciencin Henriquez in Burn After Reading</description>
-      <enclosure url="https://archive.org/details/20260614-stop-running-away" type="audio/mpeg" length="12345"/>
+      <enclosure url="https://archive.org/download/20260614-stop-running-away/20260614_Stop_Running_Away.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Sun, 14 Jun 2026 12:00:00 +0000</pubDate>
       <itunes:season>24</itunes:season>
       <itunes:episode>32</itunes:episode>
@@ -5105,16 +5105,16 @@
     </item>
 
     <item>
-      <title>To Grow a Child on New Mexico</title>
+      <title>To Grow a Child in New Mexico</title>
       <description>by Michelle Otero in Bosque Poems</description>
       <enclosure url="https://archive.org/download/20251031-to-grow-a-child-in-new-mexico/20251031_To_Grow_a_Child_in_New_Mexico.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Fri, 31 Oct 2025 12:00:00 +0000</pubDate>
       <itunes:season>20</itunes:season>
       <itunes:episode>19</itunes:episode>
       <itunes:author>Michelle Otero</itunes:author>
-      <itunes:image href="https://archive.org/download/20251030-time/20251030_Time.JPG"/>
-      <link>https://archive.org/details/20251030-time</link>
-      <guid>https://archive.org/details/20251030-time</guid>
+      <itunes:image href="https://archive.org/download/20251031-to-grow-a-child-in-new-mexico/20251031_To_Grow_a_Child_in_New_Mexico.JPG"/>
+      <link>https://archive.org/details/20251031-to-grow-a-child-in-new-mexico</link>
+      <guid>https://archive.org/details/20251031-to-grow-a-child-in-new-mexico</guid>
     </item>
 
     <item>
@@ -5302,7 +5302,7 @@
     <item>
       <title>A Prayer of Thanks for the Givers</title>
       <description>by Michelle Otero in Bosque Poems</description>
-      <enclosure url="https://archive.org/download/20251015-aqui-estamos/20251015_Aqui%CC%81_Estamos.mp3" type="audio/mpeg" length="12345"/>
+      <enclosure url="https://archive.org/download/20251016-a-prayer-of-thanks-for-the-givers/20251016_A_Prayer_of_Thanks_for_the_Givers.mp3" type="audio/mpeg" length="12345"/>
       <pubDate>Thu, 16 Oct 2025 12:00:00 +0000</pubDate>
       <itunes:season>20</itunes:season>
       <itunes:episode>3</itunes:episode>
