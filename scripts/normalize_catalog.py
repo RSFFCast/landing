@@ -5,6 +5,7 @@ only if it's off target and has never been replaced before. archive.org keeps th
 version in the item's history folder. File names don't change, so the feed isn't touched.
 Safe to run again: finished episodes are skipped.
 """
+import html
 import json
 import os
 import re
@@ -31,17 +32,17 @@ def parse_day(text, fallback):
         raise pub.Problem(f"Date should look like 20260609, not {text}")
 
 
-def episodes(since):
-    """[(date, item id, mp3 name)], newest first, each audio file once."""
+def episodes(since, only=()):
+    """[(date, item id, mp3 name)], newest first, each audio file once. only: exact dates."""
     seen, out = set(), []
     for day, _, _, raw, _ in pub.feed_items(pub.read_feed()):
         m = re.search(r'<enclosure url="https://archive\.org/download/([^/"]+)/([^"]+\.mp3)"', raw)
-        if day < since:
+        if day < since or (only and day not in only):
             continue
         if not m:
             print(f"::warning::{day}: audio link in the feed isn't an archive.org mp3, skipped")
             continue
-        key = (m[1], unquote(m[2]))
+        key = (m[1], unquote(html.unescape(m[2])))
         if key not in seen:
             seen.add(key)
             out.append((day, *key))
@@ -93,15 +94,17 @@ def process(identifier, name, dry):
 
 def main():
     dry = os.environ.get("DRY_RUN", "true").lower() != "false"
-    since = parse_day(os.environ.get("SINCE"), "20260609")
+    # One date means "from then on"; several with commas means just those days.
+    dates = [parse_day(x, "20260609") for x in os.environ.get("SINCE", "").split(",")]
+    since, only = min(dates), set(dates) if len(dates) > 1 else ()
     limit = os.environ.get("LIMIT", "").strip()
-    todo = episodes(since)
+    todo = episodes(since, only)
     total = len(todo)
     if limit:
         if not limit.isdigit():
             raise pub.Problem(f"Limit should be a number, not {limit}")
         todo = todo[:int(limit)]
-    print(f"{total} episodes since {since}, checking {len(todo)}{' (DRY RUN)' if dry else ''}")
+    print(f"{total} episodes {'on the dates given' if only else f'since {since}'}, checking {len(todo)}{' (DRY RUN)' if dry else ''}")
     start, counts, failed, streak = time.time(), {}, [], 0
     for n, (day, identifier, name) in enumerate(todo, 1):
         if time.time() - start > TIME_BUDGET:
