@@ -69,7 +69,7 @@ def process(identifier, name, dry):
 
     with tempfile.TemporaryDirectory() as tmp:
         src = Path(tmp) / "audio.mp3"
-        item.get_file(remote).download(file_path=str(src), retries=3)
+        item.get_file(remote).download(file_path=src.name, destdir=tmp, retries=3)
         before = pub.loudness(src)
         if abs(before - pub.TARGET_LUFS) <= CLOSE_ENOUGH:
             print(f"  {before:.1f} LUFS, fine as is")
